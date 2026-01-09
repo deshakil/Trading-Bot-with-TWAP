@@ -46,7 +46,7 @@ This project was developed as part of an **internship application assignment** a
 
 ## 📂 Project Structure
 
-````
+```
 
 trading_bot/
 │
@@ -56,8 +56,7 @@ trading_bot/
 ├── logger.py # Logging setup
 ├── requirements.txt # Dependencies
 └── README.md # Project documentation
-
-
+```
 
 ---
 
@@ -82,7 +81,7 @@ No real funds are involved.
 ```bash
 git clone <repository-url>
 cd trading_bot
-````
+```
 
 ### 2️⃣ Install Dependencies
 
