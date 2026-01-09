@@ -1,0 +1,8 @@
+2026-01-09 19:38:09,432 - INFO - Binance Futures Testnet client initialized
+2026-01-09 19:38:34,838 - ERROR - APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-01-09 19:39:33,699 - INFO - Binance Futures Testnet client initialized
+2026-01-09 19:39:57,070 - INFO - Market Order Placed: {'orderId': 11539951902, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ93ad0136811695f3c6ad9c', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.003', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1767967799026}
+2026-01-09 19:44:20,215 - INFO - Binance Futures Testnet client initialized
+2026-01-09 19:44:35,370 - INFO - Market Order Placed: {'orderId': 11540042189, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ397b0f20d3a889239a4e53', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.003', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1767968077327}
+2026-01-09 19:48:24,338 - INFO - Binance Futures Testnet client initialized
+2026-01-09 19:51:51,016 - INFO - Binance Futures Testnet client initialized
